@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <defs>
+    <linearGradient id="leaf" x2=".3" y2="1"><stop stop-color="#fdff85"/><stop offset="1" stop-color="#6cc834"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#35c8b3"/><stop offset="1" stop-color="#185d51"/></linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#sky)"/>
+  <g stroke="#263f23" stroke-width="4" stroke-linejoin="round">
+    <path fill="url(#leaf)" d="M66 49Q63 12 19 17Q21 48 66 49Q72 12 109 11Q108 47 66 49"/>
+    <path fill="#ed4b31" d="M27 96L16 113L47 108Q63 127 95 106L87 90Z"/>
+    <path fill="url(#leaf)" d="M64 41C3 30 6 111 64 108C123 111 125 29 64 41Z"/>
+  </g>
+  <ellipse cx="64" cy="78" rx="36" ry="26" fill="#fff3c6"/>
+  <g fill="#503323"><ellipse cx="48" cy="74" rx="5" ry="9"/><ellipse cx="80" cy="74" rx="5" ry="9"/><path d="M55 84Q64 89 73 84Q64 104 55 84"/></g>
+  <g fill="#ff9875"><ellipse cx="39" cy="84" rx="6" ry="4"/><ellipse cx="89" cy="84" rx="6" ry="4"/></g>
+  <path fill="#fffada" d="M104 32L108 42L118 46L108 50L104 60L100 50L90 46L100 42Z"/>
+</svg>
