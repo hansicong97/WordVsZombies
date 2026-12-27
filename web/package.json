@@ -1,0 +1,20 @@
+{
+  "name": "word-vs-zombies-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
+    "build": "npm run typecheck && vite build",
+    "play": "node play.mjs",
+    "verify:local": "node verify/local.mjs",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "单词保卫战 · 萌芽守卫队",
+  "short_name": "单词保卫战",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#194d48",
+  "theme_color": "#174b45",
+  "icons": [
+    { "src": "./sprout.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

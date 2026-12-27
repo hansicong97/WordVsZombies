@@ -1,0 +1,394 @@
+/* 关卡准备页沿用纸张和种子卡的样式，切换玩法不重抽预览词。 */
+.mode-pick {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7em;
+}
+.mode-pick button {
+  padding: 0.3em;
+  font-size: 1.06em;
+}
+.mode-pick [aria-pressed='true'] {
+  background: linear-gradient(#239c83, #137062);
+  border-color: #154f3d;
+  color: #fffbed;
+  box-shadow:
+    inset 0 2px #83e1bc,
+    inset 0 -3px #155549,
+    0 0.18em #143e35;
+}
+.mode-pick .pic {
+  width: 1.64em;
+}
+.mode-pick .sun {
+  font-size: 1.18em;
+}
+.prep .mode-help {
+  margin: 0.75em 0 0.32em;
+  color: #126754;
+  font-size: 0.94em;
+}
+.sun-results .recap {
+  max-height: 32dvh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding-right: 0.28em;
+}
+
+/* 答题栏单独占一行，战场画布和种植区域始终完整可见。 */
+.sun-mode {
+  --bar: clamp(84px, 18dvh, 9em);
+  grid-template-rows: min(100dvh - var(--bar), 73vw) var(--bar);
+  place-content: center;
+  background: #143c32;
+}
+.sun-mode .terrain {
+  height: 100%;
+}
+.lawn {
+  display: contents;
+}
+.sun-mode .hud .progress span + span {
+  color: #ffe17a;
+  border-left: 1px solid #ffdf937a;
+  padding-left: 0.7em;
+}
+.seed kbd {
+  position: absolute;
+  left: -0.24em;
+  top: -0.34em;
+  z-index: 1;
+  background: #51361f;
+  color: #fff8e3;
+  font:
+    800 0.72em/1.45 'Trebuchet MS',
+    sans-serif;
+  width: 1.55em;
+  border-radius: 0.45em;
+}
+.sun-quiz {
+  width: min(100vw, 230dvh);
+  height: 100%;
+  padding: 0.7em 3% 0.3em;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 20% 1fr 10%;
+  grid-template-rows: 1fr 1.7em;
+  column-gap: 1.8%;
+  color: #fff7dc;
+  border-top: 0.24em solid #603f22;
+  box-shadow:
+    inset 0 0.16em #efc882,
+    inset 0 0.32em #815732,
+    0 -0.16em #ffdf9f;
+  background: linear-gradient(#226a5a, #124537);
+  text-align: center;
+}
+.sun-intro {
+  grid-area: 1 / 1 / -1 / -1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+}
+.sun-intro h2,
+.sun-intro b {
+  color: #ffea8e;
+  line-height: 1.4;
+}
+.sun-intro b {
+  font-size: 1.22em;
+}
+.sun-intro b .pic {
+  width: 3em;
+}
+.sun-prompt {
+  grid-row: 1 / -1;
+  border-right: 2px dashed #f2d58977;
+  padding-right: 4%;
+}
+.sun-prompt span,
+.sun-feedback b {
+  color: #ffe282;
+}
+.sun-prompt h2 {
+  font-size: 1.85em;
+  margin-top: 0.1em;
+  line-height: 1.2;
+  text-shadow: 0 0.09em #132e27;
+  overflow-wrap: anywhere;
+}
+.sun-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65em;
+}
+.sun-options button {
+  min-height: 2.7em;
+  padding: 0.22em;
+  font-size: 1.22em;
+  border-radius: 0.8em;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.sun-options small {
+  border-radius: 50%;
+  width: 1.52em;
+  color: #724d24;
+  background: #edcc88;
+  font-size: 0.68em;
+  flex: none;
+  line-height: 1.52;
+}
+.sun-options .right {
+  color: #144534;
+  background: #bbf28a;
+  box-shadow:
+    inset 0 -3px #75bb58,
+    0 0.18em #263d1f;
+}
+.sun-options .wrong {
+  background: #ffb097;
+  box-shadow:
+    inset 0 -3px #dc764f,
+    0 0.18em #692c17;
+}
+.sun-tools {
+  grid-area: 1 / 3 / -1 / 4;
+  display: grid;
+  gap: 0.55em;
+}
+.sun-tools button {
+  min-height: 2.25em;
+  padding: 0.2em;
+  font-size: 0.92em;
+  background: #186052;
+  border-color: #95d9b5;
+  color: #fff8db;
+  box-shadow: 0 0.15em #0b372e;
+}
+.sun-feedback {
+  grid-column: 2;
+  line-height: 1.2;
+  font-size: 0.95em;
+}
+.sun-feedback .tick {
+  color: #bdf98c;
+}
+.sun-feedback b {
+  margin-left: 0.4em;
+}
+.sun-feedback.miss {
+  color: #ffd39b;
+}
+@media (pointer: coarse) {
+  .seed kbd {
+    display: none;
+  }
+}
+@media (orientation: landscape) and (max-height: 560px) {
+  .prep .mode-help {
+    margin: 0.45em 0 0;
+  }
+  .mode-pick button {
+    min-height: 2.2em;
+    padding: 0.1em;
+  }
+  .sun-results .recap {
+    max-height: 25dvh;
+  }
+  .sun-quiz {
+    padding: 0.48em 1.5% 0.14em;
+    column-gap: 1.25%;
+  }
+  .sun-prompt h2 {
+    font-size: 1.58em;
+  }
+  .sun-tools button {
+    min-height: 2.6em;
+  }
+  .sun-mode .tray {
+    font-size: 0.92em;
+  }
+  .sun-mode canvas {
+    top: max(14.5%, 42px);
+    height: min(62%, 100% - max(14.5%, 42px) - 6em);
+  }
+  .sun-mode .tip {
+    font-size: 0.87em;
+    padding: 0.12em 0.8em;
+  }
+  .sun-options {
+    gap: 0.4em;
+  }
+  .sun-options button {
+    font-size: 1.1em;
+    min-height: 3em;
+  }
+}
+@media (orientation: portrait) {
+  .sun-mode {
+    --bar: min(34dvh, 66vw);
+    grid-template-rows: minmax(0, 1fr) var(--bar);
+    font-size: min(3vw, 2dvh);
+    background: linear-gradient(#15372e, #225f4f);
+  }
+  .sun-mode:before {
+    display: none;
+  }
+  .sun-mode .terrain {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    background-size: 0;
+    gap: 0.7em;
+    padding: 0.9em 0 1.25em;
+  }
+  .sun-mode .hud {
+    position: static;
+    margin-inline: 2%;
+  }
+  .sun-mode .lawn {
+    display: block;
+    position: relative;
+    background-image: inherit;
+    background-size: 100% 100%;
+  }
+  .sun-mode .dock {
+    position: static;
+    gap: 0.75em;
+  }
+  .sun-mode .tray {
+    gap: 0.75em 0.45em;
+  }
+  .sun-mode .tray:has(.seed:nth-of-type(3)) .seed {
+    order: -1;
+    width: 30%;
+    padding-inline: 0;
+  }
+  .sun-mode .tray:has(.seed:nth-of-type(4)) .seed {
+    width: 22%;
+  }
+  .sun-mode .seed .pic {
+    width: 3.1em;
+  }
+  .sun-mode .wallet {
+    font-size: 1.3em;
+  }
+  .sun-quiz {
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 1fr 2fr 1.8em;
+    column-gap: 0.6em;
+    padding: 0.75em 3vw 0.4em;
+    font-size: min(3.9vw, 2.05dvh);
+  }
+  .sun-prompt {
+    grid-area: 1 / 1 / 2 / 2;
+    text-align: left;
+    border: 0;
+  }
+  .sun-prompt h2 {
+    font-size: 1.42em;
+  }
+  .sun-tools {
+    grid-area: 1 / 2 / 2 / 3;
+    grid-template-columns: 1fr 1fr;
+  }
+  .sun-tools button {
+    padding: 0.3em 0.75em;
+    min-height: 2.8em;
+  }
+  .sun-options {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sun-options button {
+    font-size: 1.15em;
+  }
+  .sun-feedback {
+    grid-column: 1 / -1;
+  }
+  .sun-intro {
+    flex-wrap: wrap;
+    gap: 0.6em;
+  }
+  .sun-intro b {
+    flex-basis: 100%;
+  }
+  .sun-intro .next {
+    display: none;
+  }
+}
+
+/* 战斗信息跟随屏幕字号，选中攻击芽时可按提示直接补防。 */
+.battle .dispatch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5em;
+  width: 97%;
+  font-size: clamp(13px, 1em, 19px);
+  text-align: center;
+}
+.dispatch .forecast {
+  color: #ffed93;
+  background: #193e36;
+  border: 2px solid #e7c67b;
+  padding: .3em .68em;
+  border-radius: 2em;
+  white-space: nowrap;
+  box-shadow: 0 2px 1px #462d1a80;
+}
+.dispatch [data-do=cover] {
+  pointer-events: auto;
+  padding: .36em .78em;
+  min-height: 38px;
+}
+.dispatch .tip { font-size: max(13px, .92em); padding-inline: .75em; }
+.hud [data-do=speed] { min-width: 3.5em; border-radius: 1.4em; font-variant-numeric: tabular-nums; }
+.sun-quiz .sun-tools button { min-height: 39px; }
+.battle .hud .round { min-height: 36px; min-width: 36px; }
+.battle .hud [data-do=speed] { min-width: max(3.5em, 48px); }
+.long-words .sun-prompt h2 { font-size: clamp(15px, 1.45em, 25px); }
+.long-words .sun-options button { font-size: clamp(14px, 1.05em, 20px); line-height: 1.1; }
+.sun-prompt, .sun-feedback, .sun-options { min-width: 0; overflow-wrap: anywhere; }
+
+@media (orientation: portrait) {
+  .battle .dispatch { gap: .32em; }
+  .dispatch .forecast { padding-inline: .5em; }
+  .battle .hud { gap: .3em; }
+  .battle .hud .tools { gap: .36em; }
+  .battle .tray { gap: .55em; }
+  .battle .hud strong, .battle .progress { padding-inline: .5em; }
+  .battle .tray button { min-height: 39px; }
+  .battle .tray .seed { min-height: 44px; }
+  .sun-mode .sun-options button { min-height: 42px; }
+  .sun-mode .sun-tools button { min-height: 42px; }
+  .sun-mode.long-words .sun-quiz { grid-template-rows: 1fr 2fr auto; }
+  .battle .dispatch .tip { padding: .3em .5em; }
+}
+@media (orientation: portrait) and (max-width: 600px) {
+  .battle .hud strong { display: none; }
+  .battle .hud .progress { margin-left: 0; font-size: 12px; }
+  .battle .hud .undo button { min-height: 36px; font-size: 12px; }
+  .sun-mode { --bar: clamp(209px, 31dvh, 280px); }
+  .sun-mode .sun-quiz { font-size: clamp(13px, 3.6vw, 16px); }
+  .sun-mode .tray:has(.seed:nth-of-type(4)) .seed { width: 23%; }
+  .sun-mode .seed .pic { width: 2.7em; }
+  .battle .dock { gap: .5em; }
+}
+@media (orientation: landscape) and (max-height: 560px) {
+  .sun-mode { --bar: 98px; }
+  .sun-quiz { padding-block: 5px; grid-template-rows: 1fr 23px; }
+  .sun-quiz .sun-tools { gap: 6px; }
+  .sun-quiz .sun-tools button { min-height: 38px; font-size: 13px; }
+  .sun-options button { min-height: 40px; font-size: max(14px, 1em); }
+  .long-words .sun-options small { display: none; }
+  .sun-feedback { font-size: 12px; }
+  .sun-mode .dispatch .tip { font-size: 13px; }
+  .battle .dispatch .forecast { padding-block: .16em; }
+  .sun-mode .dock { bottom: 4px; gap: 4px; }
+  .sun-mode canvas { top: 45px; height: calc(100% - 132px); }
+  .battle .tray button { min-height: 38px; }
+  .sun-mode .tray { font-size: clamp(11px, 1.8vw, 14px); }
+  .sun-mode .tray .seed .pic { width: 2.3em; }
+}

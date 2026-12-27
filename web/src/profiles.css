@@ -1,0 +1,69 @@
+.student-button {
+  max-width: min(28vw, 11em);
+  padding: 0.52em 0.85em;
+}
+.student-button > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.student-list {
+  margin: 1em auto;
+  padding: 0.35em 0.9em;
+  background: #fff8de;
+  border-radius: 1em;
+}
+.student-list > div {
+  min-height: 3.5em;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  justify-content: space-between;
+}
+.student-list > div + div {
+  border-top: 2px dashed #d4b077;
+}
+.student-list b {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.profiles input {
+  width: min(54vw, 16em);
+  font: inherit;
+  font-size: max(16px, 1rem);
+  padding: 0.55em 0.8em;
+  color: inherit;
+  border: 2px solid #c68743;
+  border-radius: 0.8em;
+}
+.profiles [role='status'],
+.confirm .owner-warning {
+  color: #942c16;
+}
+.confirm .owner-warning {
+  flex-basis: 100%;
+}
+.confirm .owner-warning input {
+  min-width: 1.3rem;
+  min-height: 1.3rem;
+  vertical-align: middle;
+}
+
+/* 临时练习时给导出入口留出空间，避免遮住手机上的学生切换或返回按钮。 */
+body:has(#temporary:not([hidden])) {
+  display: flex;
+  flex-direction: column;
+}
+body #temporary:not([hidden]) {
+  position: static;
+  order: -1;
+  transform: none;
+  align-self: center;
+}
+#app:has(~ #temporary:not([hidden])) {
+  flex: 1;
+  min-height: 0;
+}
+#app:has(~ #temporary:not([hidden])) :is(.terrain, .paper) {
+  max-height: 100%;
+}

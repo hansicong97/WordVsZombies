@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "levels": {
+    "1": [
+      {
+        "en": "apple",
+        "cn": "苹果"
+      },
+      {
+        "en": "cat",
+        "cn": "猫"
+      },
+      {
+        "en": "dog",
+        "cn": "狗"
+      },
+      {
+        "en": "red",
+        "cn": "红色的"
+      },
+      {
+        "en": "blue",
+        "cn": "蓝色的"
+      },
+      {
+        "en": "book",
+        "cn": "书"
+      },
+      {
+        "en": "pen",
+        "cn": "钢笔"
+      },
+      {
+        "en": "bag",
+        "cn": "书包"
+      },
+      {
+        "en": "one",
+        "cn": "一"
+      },
+      {
+        "en": "two",
+        "cn": "二"
+      },
+      {
+        "en": "three",
+        "cn": "三"
+      },
+      {
+        "en": "hand",
+        "cn": "手"
+      },
+      {
+        "en": "eye",
+        "cn": "眼睛"
+      },
+      {
+        "en": "nose",
+        "cn": "鼻子"
+      },
+      {
+        "en": "milk",
+        "cn": "牛奶"
+      }
+    ],
+    "2": [
+      {
+        "en": "pencil",
+        "cn": "铅笔"
+      },
+      {
+        "en": "ruler",
+        "cn": "尺子"
+      },
+      {
+        "en": "eraser",
+        "cn": "橡皮"
+      },
+      {
+        "en": "teacher",
+        "cn": "老师"
+      },
+      {
+        "en": "student",
+        "cn": "学生"
+      },
+      {
+        "en": "classroom",
+        "cn": "教室"
+      },
+      {
+        "en": "desk",
+        "cn": "课桌"
+      },
+      {
+        "en": "chair",
+        "cn": "椅子"
+      },
+      {
+        "en": "window",
+        "cn": "窗户"
+      },
+      {
+        "en": "door",
+        "cn": "门"
+      },
+      {
+        "en": "bird",
+        "cn": "鸟"
+      },
+      {
+        "en": "fish",
+        "cn": "鱼"
+      },
+      {
+        "en": "rice",
+        "cn": "米饭"
+      },
+      {
+        "en": "egg",
+        "cn": "鸡蛋"
+      },
+      {
+        "en": "water",
+        "cn": "水"
+      }
+    ],
+    "3": [
+      {
+        "en": "strong",
+        "cn": "强壮的"
+      },
+      {
+        "en": "thin",
+        "cn": "瘦的"
+      },
+      {
+        "en": "quiet",
+        "cn": "安静的"
+      },
+      {
+        "en": "friendly",
+        "cn": "友好的"
+      },
+      {
+        "en": "kitchen",
+        "cn": "厨房"
+      },
+      {
+        "en": "bedroom",
+        "cn": "卧室"
+      },
+      {
+        "en": "phone",
+        "cn": "电话"
+      },
+      {
+        "en": "fridge",
+        "cn": "冰箱"
+      },
+      {
+        "en": "sofa",
+        "cn": "沙发"
+      },
+      {
+        "en": "table",
+        "cn": "桌子"
+      },
+      {
+        "en": "beef",
+        "cn": "牛肉"
+      },
+      {
+        "en": "noodles",
+        "cn": "面条"
+      },
+      {
+        "en": "vegetable",
+        "cn": "蔬菜"
+      },
+      {
+        "en": "spoon",
+        "cn": "勺子"
+      },
+      {
+        "en": "chopsticks",
+        "cn": "筷子"
+      }
+    ],
+    "4": [
+      {
+        "en": "bike",
+        "cn": "自行车"
+      },
+      {
+        "en": "scientist",
+        "cn": "科学家"
+      },
+      {
+        "en": "hospital",
+        "cn": "医院"
+      },
+      {
+        "en": "cinema",
+        "cn": "电影院"
+      },
+      {
+        "en": "museum",
+        "cn": "博物馆"
+      },
+      {
+        "en": "dictionary",
+        "cn": "词典"
+      },
+      {
+        "en": "tomorrow",
+        "cn": "明天"
+      },
+      {
+        "en": "tonight",
+        "cn": "今晚"
+      },
+      {
+        "en": "weather",
+        "cn": "天气"
+      },
+      {
+        "en": "sunny",
+        "cn": "晴朗的"
+      },
+      {
+        "en": "cloudy",
+        "cn": "多云的"
+      },
+      {
+        "en": "rainy",
+        "cn": "下雨的"
+      },
+      {
+        "en": "angry",
+        "cn": "生气的"
+      },
+      {
+        "en": "worried",
+        "cn": "担心的"
+      },
+      {
+        "en": "hobby",
+        "cn": "爱好"
+      }
+    ]
+  }
+}

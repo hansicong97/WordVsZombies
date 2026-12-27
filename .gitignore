@@ -1,0 +1,42 @@
+# Local environments, installed dependencies and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.vite/
+*.tsbuildinfo
+
+# Generated files
+/build/
+/dist/
+/web/dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tmp
+*.bak
+*.zip
+# The Web README links to this small, reviewed snapshot of the earlier game.
+!/web/before-upgrade-1215.zip
+
+# Local settings, secrets and player data
+.claude/
+.codex/
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+.npmrc
+.DS_Store
+Thumbs.db
+desktop.ini
+save.json
+words.json
+wvz-web-*.json
+单词保卫战-*.json
